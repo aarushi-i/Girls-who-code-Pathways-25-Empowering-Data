@@ -26,7 +26,8 @@ You can extend your project further by:
 
 ###  Attributions
 *If you used any code, stories, or poems from another person or group of people, tell us about it here. Make sure it is in the public domain, has a license that allows you to use it, or is one of your own. 
-- Add here if applicable
+- A subset of 135 columns from the LivWell dataset which contains data on the well-being of women in 52 countries.
+ https://www.kaggle.com/datasets/konradb/wellbeing-of-women-in-52-countries
 
 ---
 
@@ -41,13 +42,3 @@ This is where you will write your main program.
 
 ### ← GWCutilities.py
 A collection of utility functions for formatting output to the console in this project.
-
-### ← livwell135.csv
-A subset of 135 columns from the LivWell dataset which contains data on the well-being of women in 52 countries.
- 
- https://www.kaggle.com/datasets/konradb/wellbeing-of-women-in-52-countries
-
- ### ← livwell175.csv
-A subset of 175 columns from the LivWell dataset which contains data on the well-being of women in 52 countries. 
-This data set has information in it which may be upsetting or difficult to understand for some people.
-There is a description of what additional information is in this file in Part 3 Step 1.
